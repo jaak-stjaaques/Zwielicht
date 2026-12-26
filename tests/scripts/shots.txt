@@ -1,0 +1,52 @@
+# The screenshots of docs/screenshots and the hub card: tests/run_host.sh tests/scripts/shots.txt (ZWIELICHT)
+# boot 900, home 4500, side B 7000, mirror 9500, tone 11000, mix 11500, env 13000, fx 13500, lfo 14500, arp 17500,
+# seq (recording) 23800, seq (the row) 26600, seq playing 32000, glo 33500, glo2 34000
+# buttons: 0 OCT- 1 OCT+ 2 FX 3 SEL 4 ENV 5 LFO 6 EDIT 7 GLO 8 HOME 9 SAVE 10 ARP 11 SEQ 12 PLAY 13 REC
+# encoders: 0 SELECT 1 ALGORITHM 2..5 KNOB1..4 6 PRESETS
+900 shot
+2000 keys 0x800
+4500 shot
+4600 btn 3
+7000 shot
+7100 btn 3
+8000 btndown 3
+9500 shot
+9600 btnup 3
+9700 btn 6
+11000 shot
+11050 btn 6
+11100 enc 2 20
+11500 shot
+11550 enc 2 -50
+11600 btn 4
+13000 shot
+13050 btn 2
+13100 enc 5 15
+13500 shot
+13550 enc 5 -50
+13600 btn 5
+13650 btn 5
+14500 shot
+14550 btn 5
+14600 btn 10
+14700 btn 10
+17500 shot
+17550 btn 10
+17600 keys 0
+18000 btn 13
+18200 keys 0x800
+20200 keys 0x4000
+22200 btn 3
+23200 keys 0x200
+23800 shot
+24700 keys 0
+24900 btn 13
+26600 shot
+26700 btn 12
+32000 shot
+32100 btn 12
+32200 btn 7
+33500 shot
+33550 btn 7
+34000 shot
+34200 end

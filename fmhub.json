@@ -1,0 +1,12 @@
+{
+  "what": "An undertone synthesizer after Oskar Sala's Mixtur-Trautonium, made for long, slow pads. A key plays one high note and up to four undertones beneath it, its frequency divided by 1 to 16: dark, pure chords from one finger, no theory needed. SELECT slides between two chords (A / B); hold it for MIRROR, and the undertones flip into overtones, minor into major. A sequencer of eight held chords that glide into one another, and an ARP that is a wave through the chord, never cutting it. Formants, ensemble, reverb. The fourth of the classic series.",
+  "kinds": [
+    "synth",
+    "ambient"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Zwielicht/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/fmhub-card.png",
+  "color": "#8A7AFF",
+  "sounds": "presets"
+}
