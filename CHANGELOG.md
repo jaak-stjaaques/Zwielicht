@@ -2,7 +2,7 @@
 
 ## 0.0.1
 
-The first version.
+The first version, played on a real FM-1.
 
 - **Undertones**: a key plays one high note and up to four tones under it, its frequency divided by 1 to 16.
 - **A / B** on SELECT, sliding between two sets of undertones; hold it for **MIRROR**, undertones into overtones.
