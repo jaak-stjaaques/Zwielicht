@@ -10,7 +10,7 @@
 </p>
 
 > [!WARNING]
-> Not yet tested on a real FM-1. Use at your own risk.
+> Tested on a real FM-1, but use at your own risk.
 
 ZWIELICHT (German for *twilight*) is an **undertone synthesizer** for the **M‑VAVE FM‑1**, after Oskar Sala's
 **Mixtur‑Trautonium**, made for long, slow, dark pads. Most sounds are built from tones **above** a note. This one builds
